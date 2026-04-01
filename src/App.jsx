@@ -2,6 +2,14 @@ import { useEffect } from 'react'
 import './App.css'
 import eryImg from './assets/ery.png'
 import logoImg from './assets/logo.webp'
+import dep1 from './assets/depoimento1.png'
+import dep2 from './assets/depoimento2.png'
+import dep3 from './assets/depoimento3.png'
+import dep5 from './assets/depoimento5.png'
+import dep6 from './assets/depoimento6.png'
+import depVideo from './assets/depoimento-video.mp4'
+import depVideoThumb from './assets/thumb.png'
+import depVideo2 from './assets/depoimento.mp4'
 
 // ─── Constantes ────────────────────────────────────────────────────────────────
 const WA_NUMBER  = '5513981227147'
@@ -162,19 +170,79 @@ export default function App() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════════
-          PROVA SOCIAL — Depoimento
+          PROVA SOCIAL — Galeria de Depoimentos
       ══════════════════════════════════════════════════════════════════ */}
-      <section className="testimonial" aria-label="Depoimento">
+      <section className="social-proof" aria-label="Depoimentos de clientes">
         <div className="container">
-          <figure className="quote animate">
-            <span className="quote-mark" aria-hidden="true">"</span>
-            <blockquote>
-              <p>Recuperei não só meu cabelo, mas minha confiança. O atendimento da Ery é único.</p>
-            </blockquote>
-            <figcaption>
-              <cite>— Maria S.</cite>
-            </figcaption>
-          </figure>
+          <div className="sp-header animate">
+            <span className="section-tag">Depoimentos</span>
+            <h2 className="section-title">Resultados que<br /><em>falam por si.</em></h2>
+          </div>
+
+          <div className="sp-grid">
+
+            {/* ─ Left: mosaic gallery ─ */}
+            <div className="sp-gallery">
+              <div className="sp-col sp-col-a">
+                <div className="depoi-card dc-1 animate" style={{ transitionDelay: '0.08s' }}>
+                  <img src={dep1} alt="Depoimento de cliente 1" loading="lazy" />
+                </div>
+                <div className="depoi-card dc-3 animate" style={{ transitionDelay: '0.24s' }}>
+                  <img src={dep3} alt="Depoimento de cliente 3" loading="lazy" />
+                </div>
+                <div className="depoi-card dc-5 animate" style={{ transitionDelay: '0.4s' }}>
+                  <img src={dep5} alt="Depoimento de cliente 5" loading="lazy" />
+                </div>
+              </div>
+              <div className="sp-col sp-col-b">
+                <div className="depoi-card dc-2 animate" style={{ transitionDelay: '0.16s' }}>
+                  <img src={dep2} alt="Depoimento de cliente 2" loading="lazy" />
+                </div>
+                <div className="depoi-card dc-6 animate" style={{ transitionDelay: '0.4s' }}>
+                  <img src={dep6} alt="Depoimento de cliente 6" loading="lazy" />
+                </div>
+              </div>
+            </div>
+
+            {/* ─ Video 1 ─ */}
+            <div className="sp-video-col animate" style={{ transitionDelay: '0.12s' }}>
+              <div className="sp-video-wrap sp-video-wrap--1">
+                <div className="sp-video-ring" aria-hidden="true" />
+                <video
+                  controls
+                  playsInline
+                  preload="metadata"
+                  poster={depVideoThumb}
+                  className="sp-video"
+                  aria-label="Depoimento em vídeo 1"
+                >
+                  <source src={depVideo} type="video/mp4" />
+                </video>
+              </div>
+            </div>
+
+            {/* ─ Video 2 ─ */}
+            <div className="sp-video-col animate" style={{ transitionDelay: '0.22s' }}>
+              <div className="sp-video-wrap sp-video-wrap--2">
+                <video
+                  controls
+                  playsInline
+                  preload="metadata"
+                  className="sp-video"
+                  aria-label="Depoimento em vídeo 2"
+                >
+                  {/* TODO: replace with second video file */}
+                  <source src={depVideo2} type="video/mp4" />
+                </video>
+              </div>
+            </div>
+
+            {/* ─ Note below both videos ─ */}
+            <p className="sp-video-note animate" style={{ transitionDelay: '0.32s' }}>
+              Assista ao depoimento de clientes que recuperaram não só o cabelo, mas a autoestima.
+            </p>
+
+          </div>
         </div>
       </section>
 
