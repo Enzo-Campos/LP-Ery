@@ -1,54 +1,40 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ery Santos | Especialista em Saúde Capilar em Santos</title>
-    <meta name="description" content="Especialista em Saúde Capilar em Santos. Tratamento humanizado e integrativo para queda de cabelo. Recupere sua confiança sem procedimentos invasivos." />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://erysantostricologista.com.br/saude-capilar" />
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="Ery Santos | Especialista em Saúde Capilar em Santos" />
-    <meta property="og:description" content="Tratamento humanizado e integrativo para queda de cabelo. Sem cortes e sem cirurgias." />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_BR" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ery Santos | Especialista em Saúde Capilar em Santos</title>
+  <meta name="description"
+    content="Especialista em Saúde Capilar em Santos. Tratamento humanizado e integrativo para queda de cabelo. Recupere sua confiança sem procedimentos invasivos." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://erysantostricologista.com.br/saude-capilar" />
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ery Santos | Especialista em Saúde Capilar em Santos" />
+  <meta property="og:description"
+    content="Tratamento humanizado e integrativo para queda de cabelo. Sem cortes e sem cirurgias." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
 
-    <!-- =====================================================
-         GOOGLE TAG MANAGER
-         Substitua GTM-XXXXXXX pelo seu ID real
-    ====================================================== -->
-    <script>
-      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-      })(window,document,'script','dataLayer','GTM-XXXXXXX');
-    </script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18028256922"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
 
-    <!-- =====================================================
-         META PIXEL
-         Substitua YOUR_PIXEL_ID pelo ID real do seu Pixel
-    ====================================================== -->
-    <script>
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', 'YOUR_PIXEL_ID');
-      fbq('track', 'PageView');
-    </script>
-    <!-- Schema.org LocalBusiness -->
-    <script type="application/ld+json">
+    gtag('config', 'AW-18028256922');
+  </script>
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MedicalBusiness",
@@ -65,21 +51,11 @@
       "url": "https://erysantostricologista.com.br"
     }
     </script>
-  </head>
-  <body>
-    <!-- GTM noscript -->
-    <noscript>
-      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
-        height="0" width="0" style="display:none;visibility:hidden"></iframe>
-    </noscript>
+</head>
 
-    <!-- Meta Pixel noscript (deve ficar no body) -->
-    <noscript>
-      <img height="1" width="1" style="display:none"
-        src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&amp;ev=PageView&amp;noscript=1" />
-    </noscript>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
 
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
 </html>
