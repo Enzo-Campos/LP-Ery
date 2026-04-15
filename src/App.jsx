@@ -16,14 +16,6 @@ const WA_NUMBER  = '5513981227147'
 const WA_MESSAGE = 'Olá,%20gostaria%20de%20agendar%20uma%20avaliação%20de%20saúde%20capilar'
 const WA_URL     = `https://wa.me/${WA_NUMBER}?text=${WA_MESSAGE}`
 
-// Dispara eventos de conversão em todos os pixels configurados
-function trackConversion() {
-  if (typeof window === 'undefined') return
-  window.dataLayer?.push({ event: 'whatsapp_click', event_category: 'CTA', event_label: 'WhatsApp' })
-  window.fbq?.('track', 'Contact')
-  window.gtag?.('event', 'conversion', { send_to: 'AW-CONVERSION_ID/CONVERSION_LABEL' })
-}
-
 // ─── App ───────────────────────────────────────────────────────────────────────
 export default function App() {
   // Scroll reveal via IntersectionObserver
@@ -273,6 +265,20 @@ export default function App() {
     </div>
   )
 }
+
+const trackConversion = () => {
+  if (window.gtag) {
+    window.gtag('event', 'conversion', {
+      send_to: 'AW-18028256922/wnJ6CKWgw5QcEJq9xZRD',
+    });
+  }
+
+  if (window.fbq) {
+    window.fbq('track', 'Contact', {
+      content_name: 'whatsapp_button',
+    });
+  }
+};
 
 // ─── Componentes ───────────────────────────────────────────────────────────────
 function TreatmentCard({ icon, title, desc }) {
