@@ -618,6 +618,27 @@
   width: auto;
   object-fit: contain;
 }
+.footer-social-title {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin: 1rem 0 0.4rem;
+}
+.footer-social-icons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.25rem;
+}
+.footer-social-icons a {
+  display: inline-flex;
+  color: #006008;
+  opacity: 1;
+}
+.footer-social-icons a:hover {
+  opacity: 0.75;
+}
 
 .footer-brand strong {
   display: block;
